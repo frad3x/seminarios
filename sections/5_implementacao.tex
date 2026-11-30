@@ -1,0 +1,112 @@
+% ==============================================================================
+% Secção 5: Qualidade e eficiência da execução
+% ==============================================================================
+
+\subsection{Plano de trabalhos e afetação de recursos}
+\begin{campotexto}
+\textbf{Gestão:} a coordenadora lidera uma comissão executiva com os responsáveis das atividades A2--A5, que reúne de 15 em 15 dias; há reuniões gerais mensais com o parceiro e semestrais com um painel consultivo (técnico ortoprotésico, utilizador e especialista em regulamentação). As decisões técnicas são tomadas por consenso na comissão; sem consenso, decide a coordenadora. Cada atividade entrega um relatório semestral. \textbf{Riscos e contingência:} (1) atuadores pesados ou com consumo elevado: alternativa com ajuste semiativo (travamento e mola) só em repouso; (2) potência piezoelétrica abaixo do previsto: a sola passa a alimentar só sensores e a bateria é redimensionada; (3) poucos dados de marcha: recurso a bases públicas e a simulação; (4) atraso na aprovação ética: ensaios em bancada e com voluntários sem amputação primeiro.
+\end{campotexto}
+
+\subsubsection{Lista de Milestones (designação, data, descrição)}
+
+% --- Macro auxiliar para tabelas de milestones ---
+\newcommand{\tabelaMilestone}[4]{%
+  \begin{table}[H]
+  \centering\small
+  \begin{tabularx}{\textwidth}{L{0.34\textwidth} Y}
+    \toprule
+    \rowcolor{uatablehead}
+    \multicolumn{2}{l}{\sffamily\bfseries\color{uadark} #1} \\
+    \midrule
+    \sffamily\bfseries Designação do milestone (máx. 60 caracteres) & #2 \\ \arrayrulecolor{uaborder}\hline
+    \sffamily\bfseries Data (dd/mm/aaaa) & #3 \\ \hline
+    \sffamily\bfseries Descrição (máx. 300 caracteres) & #4 \\
+    \arrayrulecolor{black}\bottomrule
+  \end{tabularx}
+  \end{table}
+}
+
+\tabelaMilestone{MILESTONE 1}{Requisitos e tamanhos-base definidos}{31/05/2028}
+  {Requisitos de utilizador e técnicos aprovados e dimensões dos tamanhos S, M, L e XL fixadas a partir de dados antropométricos. Plano regulamentar, de ética e de gestão de dados submetido.}
+\tabelaMilestone{MILESTONE 2}{Estrutura modular validada por simulação}{30/11/2028}
+  {Modelos CAD e FEM da estrutura e dos mecanismos de ajuste concluídos, com coeficientes de segurança adequados aos níveis de carga da ISO 10328. Sensores selecionados e testados em bancada.}
+\tabelaMilestone{MILESTONE 3}{Sola piezoelétrica sem chumbo caracterizada}{31/05/2029}
+  {Protótipo de sola com material sem chumbo, com potência média medida em marcha simulada e ensaio de durabilidade de 1 milhão de ciclos concluído.}
+\tabelaMilestone{MILESTONE 4}{Protótipo integrado aprovado em bancada (TRL 4)}{31/08/2029}
+  {Protótipo com estrutura, atuadores, sensores, sola e eletrónica integrados, aprovado nos ensaios estruturais e a ajustar comprimento, alinhamento e rigidez sem intervenção manual.}
+\tabelaMilestone{MILESTONE 5}{Algoritmo validado em laboratório (TRL 5)}{28/02/2030}
+  {Algoritmo de ajuste validado em laboratório de marcha com captura de movimento e plataformas de forças, com redução da assimetria da marcha face à configuração inicial.}
+\tabelaMilestone{MILESTONE 6}{Estudo-piloto concluído e plano de exploração}{31/08/2030}
+  {Estudo-piloto supervisionado com 10 utilizadores concluído e analisado. Pedido de patente submetido e plano de negócio e de certificação (MDR) aprovado.}
+
+\subsubsection{Cronograma}
+\begin{campotexto}
+O plano tem seis atividades e 18 tarefas, distribuídas por 36 meses (Figura~\ref{fig:gantt}). A A1 (gestão, requisitos e conformidade) e a A6 (comunicação e exploração) acompanham todo o projeto. As atividades técnicas seguem uma lógica em V: os requisitos (T1.2) alimentam o dimensionamento dos tamanhos-base (T2.1), a seleção de sensores (T3.1) e os materiais da sola (T3.2); a base de dados de marcha (T4.1) depende dos sensores; a integração do protótipo (T5.1) precisa da estrutura (T2.3), da eletrónica (T3.3) e de uma primeira versão do algoritmo (T4.2); os ensaios em laboratório (T5.2) antecedem o estudo-piloto (T5.3), que só começa depois da aprovação ética (T1.3). Os seis milestones estão associados às tarefas indicadas na Tabela~\ref{tab:milestones} e os entregáveis na Tabela~\ref{tab:entregaveis}.
+\end{campotexto}
+
+\begin{table}[H]
+\centering\small
+\caption{Lista de milestones}
+\label{tab:milestones}
+\begin{tabularx}{\textwidth}{L{0.15\textwidth} L{0.15\textwidth} Y L{0.16\textwidth}}
+  \toprule
+  \rowcolor{uatablehead}
+  \sffamily\bfseries\color{uadark} N.º milestone &
+  \sffamily\bfseries\color{uadark} N.º da tarefa &
+  \sffamily\bfseries\color{uadark} Título &
+  \sffamily\bfseries\color{uadark} Data \\
+  \midrule
+  M1 & T1.2, T2.1 & Requisitos e tamanhos-base definidos & 31/05/2028 \\ \arrayrulecolor{uaborder}\hline
+  M2 & T2.2, T3.1 & Estrutura modular validada por simulação & 30/11/2028 \\ \hline
+  M3 & T3.2 & Sola piezoelétrica sem chumbo caracterizada & 31/05/2029 \\ \hline
+  M4 & T2.3, T3.3, T5.1 & Protótipo integrado aprovado em bancada (TRL 4) & 31/08/2029 \\ \hline
+  M5 & T4.2, T5.2 & Algoritmo validado em laboratório (TRL 5) & 28/02/2030 \\ \hline
+  M6 & T5.3, T6.3 & Estudo-piloto concluído e plano de exploração & 31/08/2030 \\
+  \arrayrulecolor{black}\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Lista de entregáveis (resultado sob a forma de publicação ou outro tipo de elemento que permita contextualizar, avaliar ou aferir o resultado alcançado)}
+\label{tab:entregaveis}
+\begin{tabularx}{\textwidth}{L{0.14\textwidth} L{0.12\textwidth} Y L{0.13\textwidth} L{0.20\textwidth}}
+  \toprule
+  \rowcolor{uatablehead}
+  \sffamily\bfseries\color{uadark} N.º entregável &
+  \sffamily\bfseries\color{uadark} N.º tarefa &
+  \sffamily\bfseries\color{uadark} Título &
+  \sffamily\bfseries\color{uadark} Data &
+  \sffamily\bfseries\color{uadark} Tipo \\
+  \midrule
+  E1.1 & T1.2 & Especificação de requisitos & 29/02/2028 & Relatório \\ \arrayrulecolor{uaborder}\hline
+  E1.2 & T1.3 & Plano de gestão de dados e plano regulamentar & 31/05/2028 & Documento \\ \hline
+  E2.1 & T2.1 & Dimensionamento dos tamanhos-base & 31/05/2028 & Relatório \\ \hline
+  E2.2 & T2.2 & Modelos CAD e simulação FEM & 30/11/2028 & Relatório \\ \hline
+  E2.3 & T2.3 & Ensaios estruturais (ISO 10328) & 31/08/2029 & Relatório \\ \hline
+  E3.1 & T3.2 & Sola piezoelétrica sem chumbo & 31/05/2029 & Protótipo \\ \hline
+  E3.2 & T3.3 & Módulo eletrónico e gestão de energia & 30/11/2029 & Protótipo \\ \hline
+  E4.1 & T4.1 & Base de dados de marcha & 28/02/2029 & Base de dados \\ \hline
+  E4.2 & T4.2 & Algoritmo de ajuste seguro & 31/08/2029 & \textit{Software} \\ \hline
+  E4.3 & T4.3 & Aplicação e interface clínica & 28/02/2030 & \textit{Software} \\ \hline
+  E5.1 & T5.1 & Protótipo integrado ADAPTIS (TRL 4) & 31/08/2029 & Protótipo \\ \hline
+  E5.2 & T5.2 & Validação em laboratório de marcha & 28/02/2030 & Demonstrador \\ \hline
+  E5.3 & T5.3 & Resultados do estudo-piloto & 31/08/2030 & Piloto \\ \hline
+  E6.1 & T6.1 & \textit{Website} do projeto & 30/11/2027 & \textit{Website} \\ \hline
+  E6.2 & T6.2 & Artigos científicos (mín. 3) & 31/08/2030 & Publicação \\ \hline
+  E6.3 & T6.3 & Pedido de patente e plano de negócio & 31/08/2030 & Documento \\
+  \arrayrulecolor{black}\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{gantt.png}
+  \caption{Mapa de Gantt do projeto ADAPTIS (meses 1 a 36, setembro de 2027 a agosto de 2030), com as atividades, as tarefas e os milestones M1--M6.}
+  \label{fig:gantt}
+\end{figure}
+
+\subsection{Qualidade da equipa (e do consórcio)}
+\begin{campotexto}
+A equipa tem cinco elementos com formação em Engenharia Mecânica e competências complementares: projeto mecânico e simulação, materiais piezoelétricos, instrumentação e eletrónica, análise de dados e IA, e gestão e regulamentação. Cada atividade técnica tem um responsável, o que torna claras as funções e a responsabilização. A equipa já trabalhou em conjunto na conceção do ADAPTIS (poster, \textit{website} e análise PESTEL). O parceiro NeuroMech Systems traz experiência em sensorização neuromuscular, biofeedback e transferência de investigação para a saúde, com origem num projeto apoiado pelo programa UT Austin Portugal. As lacunas identificadas (prática clínica e ensaios com utilizadores) serão cobertas pela contratação de um técnico ortoprotésico, pelo parceiro clínico e pelo painel consultivo. O projeto prevê ainda recorrer aos laboratórios do Departamento de Engenharia Mecânica e do TEMA.
+\end{campotexto}

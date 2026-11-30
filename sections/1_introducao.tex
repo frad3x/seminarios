@@ -1,0 +1,132 @@
+% ==============================================================================
+% Secção 1: Introdução
+% ==============================================================================
+
+\subsection{Título do projeto (em português)}
+\begin{campotexto}
+ADAPTIS -- Prótese modular de membro inferior autoajustável, com ajuste orientado por dados e recolha de energia
+\end{campotexto}
+
+\subsection{Título do projeto (em inglês)}
+\begin{campotexto}
+ADAPTIS -- Self-adjusting modular lower-limb prosthesis with data-driven fitting and energy harvesting
+\end{campotexto}
+
+\subsection{Acrónimo}
+\begin{campotexto}
+ADAPTIS
+\end{campotexto}
+
+\subsection{Palavras-chave (em português)}
+\begin{campotexto}
+Prótese de membro inferior; ajuste automático; aprendizagem automática; recolha de energia piezoelétrica
+\end{campotexto}
+
+\subsection{Palavras-chave (em inglês)}
+\begin{campotexto}
+Lower-limb prosthesis; automated fitting; machine learning; piezoelectric energy harvesting
+\end{campotexto}
+
+\subsection{Áreas científicas principais}
+\begin{campotexto}
+Engenharia Mecânica (projeto mecânico, mecatrónica e biomecânica), Ciência e Engenharia de Materiais, Engenharia Biomédica, Engenharia Eletrónica e Informática (sistemas embebidos e inteligência artificial).
+\end{campotexto}
+
+\subsection{Duração em meses}
+\begin{campotexto}
+36 meses (setembro de 2027 a agosto de 2030).
+\end{campotexto}
+
+\subsection{Identificação de questões éticas}
+\begin{campotexto}
+O projeto envolve ensaios com pessoas com amputação do membro inferior e o tratamento de dados de saúde (altura, idade, género, peso e dados de marcha). As questões éticas identificadas e as medidas previstas são:
+\begin{itemize}[leftmargin=1.4em, itemsep=2pt, topsep=4pt]
+  \item \textbf{Ensaios com participantes humanos:} parecer prévio da Comissão de Ética competente, consentimento informado e livre, direito de desistência a qualquer momento e seguro de responsabilidade civil. Os ensaios com utilizadores só começam depois de o protótipo cumprir os ensaios estruturais em bancada \cite{iso10328}.
+  \item \textbf{Segurança do participante:} todos os ajustes automáticos ficam limitados por intervalos definidos pelo técnico ortoprotésico, que acompanha cada sessão e pode bloquear o sistema. A gestão de risco segue a ISO 14971 \cite{iso14971}.
+  \item \textbf{Proteção de dados:} os dados de marcha e antropométricos são dados de saúde, sujeitos ao RGPD \cite{rgpd2016}. Serão pseudonimizados na origem, guardados em servidores da Universidade de Aveiro e acessíveis apenas à equipa autorizada, segundo um plano de gestão de dados.
+  \item \textbf{Inteligência artificial:} o algoritmo propõe ajustes, mas a decisão clínica é sempre humana. Os critérios de decisão ficam registados e explicáveis, tendo em conta o Regulamento Europeu da IA \cite{aiact2024}.
+\end{itemize}
+\end{campotexto}
+
+\subsection{Caracterização dos proponentes}
+\begin{campotexto}
+A proposta é apresentada por um grupo de cinco estudantes do Mestrado em Engenharia Mecânica da Universidade de Aveiro (entidade proponente). A equipa está organizada por funções, cada uma ligada a uma atividade do plano de trabalhos (Secção~\ref{sec:implementacao}): coordenação e conformidade (A1), projeto mecânico (A2), sensorização e materiais (A3), algoritmo e aplicação (A4) e validação (A5). A divulgação (A6) é partilhada por todos.
+
+Como parceiro externo, a proposta conta com a NeuroMech Systems, uma \textit{startup} nascida do projeto de investigação NanoPower, apoiado pelo programa UT Austin Portugal \cite{neuromech2025,nanopower}. A colaboração é localizada: apoio à sensorização e ao processamento de sinais biomecânicos e à preparação dos protocolos de ensaio com utilizadores. Na Atividade A5 será integrado um parceiro clínico (centro de reabilitação com serviço de ortoprotesia), a formalizar durante o primeiro ano.
+\end{campotexto}
+
+% --- Macro auxiliar para tabelas de elementos internos ---
+\newcommand{\tabelaElemento}[5]{%
+  \begin{table}[H]
+  \centering\small
+  \begin{tabularx}{\textwidth}{L{0.32\textwidth} Y}
+    \toprule
+    \rowcolor{uatablehead}
+    \multicolumn{2}{l}{\sffamily\bfseries\color{uadark} #1} \\
+    \midrule
+    \sffamily\bfseries Identificação & #2 \\ \arrayrulecolor{uaborder}\hline
+    \sffamily\bfseries Competências & #3 \\ \hline
+    \sffamily\bfseries Funções no projeto & #4 \\ \hline
+    \sffamily\bfseries Envolvimento no desenvolvimento da proposta (tópicos e percentagem global) & #5 \\
+    \arrayrulecolor{black}\bottomrule
+  \end{tabularx}
+  \end{table}
+}
+
+% --- Macro auxiliar para tabelas de entidades externas ---
+\newcommand{\tabelaParceiro}[7]{%
+  \begin{table}[H]
+  \centering\small
+  \begin{tabularx}{\textwidth}{L{0.32\textwidth} Y}
+    \toprule
+    \rowcolor{uatablehead}
+    \multicolumn{2}{l}{\sffamily\bfseries\color{uadark} #1} \\
+    \midrule
+    \sffamily\bfseries Identificação & #2 \\ \arrayrulecolor{uaborder}\hline
+    \sffamily\bfseries Representante & #3 \\ \hline
+    \sffamily\bfseries Competências & #4 \\ \hline
+    \sffamily\bfseries Funções no projeto & #5 \\ \hline
+    \sffamily\bfseries Entidade / setor & #6 \\ \hline
+    \sffamily\bfseries Elementos que constituem o proponente e respetiva função (facultativo) & #7 \\
+    \arrayrulecolor{black}\bottomrule
+  \end{tabularx}
+  \end{table}
+}
+
+\tabelaElemento{Elemento 1 -- Entidade proponente \#1 (grupo)}
+  {Rita Matias, N.º Mec. 112990}
+  {Gestão de projeto, regulamentação de dispositivos médicos, biomecânica da marcha.}
+  {Coordenadora do projeto (A1). Plano regulamentar (MDR), ética e RGPD. Apoio ao estudo-piloto (A5).}
+  {Enquadramento, análise PESTEL e quadro legal; 20\,\%.}
+
+\tabelaElemento{Elemento 2 -- Entidade proponente \#1 (grupo)}
+  {Filipe David, N.º Mec. 113590}
+  {Projeto mecânico, CAD, simulação por elementos finitos, mecanismos e atuadores.}
+  {Responsável pela A2: tamanhos-base, estrutura modular, mecanismos de ajuste e ensaios estruturais.}
+  {Arquitetura da prótese e plano de trabalhos; 20\,\%.}
+
+\tabelaElemento{Elemento 3 -- Entidade proponente \#1 (grupo)}
+  {Tomás Frade, N.º Mec. 113507}
+  {Materiais piezoelétricos e eletroativos (PVDF, compósitos), processamento e caracterização de materiais.}
+  {Responsável pela A3 (sola piezoelétrica sem chumbo e gestão de energia), em articulação com a eletrónica.}
+  {Estado da arte de materiais e energia, orçamento; 20\,\%.}
+
+\tabelaElemento{Elemento 4 -- Entidade proponente \#1 (grupo)}
+  {Henrique Correia, N.º Mec. 107695}
+  {Instrumentação, sensores, eletrónica de baixo consumo e sistemas embebidos.}
+  {Integração dos sensores (T3.1) e da eletrónica (T3.3). Responsável pela integração do protótipo (T5.1).}
+  {Arquitetura técnica e sensorização; 20\,\%.}
+
+\tabelaElemento{Elemento 5 -- Entidade proponente \#1 (grupo)}
+  {Cíntia Vieira, N.º Mec. 114188}
+  {Análise de dados, aprendizagem automática, desenvolvimento de \textit{software} e de aplicações.}
+  {Responsável pela A4: base de dados de marcha, algoritmo de ajuste e aplicação. Responsável pela comunicação (A6).}
+  {Funcionamento em quatro etapas, comunicação e \textit{website}; 20\,\%.}
+
+\tabelaParceiro{Entidade externa \#1 (Parceiro)}
+  {NeuroMech Systems (\textit{startup})}
+  {Cláudia Lopes (TEMA -- Universidade de Aveiro)}
+  {Sensorização neuromuscular e biomecânica, elétrodos flexíveis, nanogeradores triboelétricos, biofeedback e reabilitação personalizada \cite{neuromech2025,nanopower}.}
+  {Consultoria em sensorização e processamento de sinais (T3.1, T4.1); apoio aos protocolos de ensaio e à interpretação clínica dos dados (T5.2, T5.3).}
+  {Empresa de base tecnológica; saúde digital e reabilitação.}
+  {Cláudia Lopes (investigação e sensorização) e Nelson Azevedo (experiência clínica em reabilitação).}

@@ -1,0 +1,83 @@
+% ==============================================================================
+% Secção 3: Excelência técnico-científica
+% ==============================================================================
+
+\subsection{Visão a longo prazo}
+\begin{campotexto}
+A adaptação de uma prótese de membro inferior depende da anatomia, do peso, do padrão de marcha e das atividades de cada pessoa. Hoje, a seleção e a configuração exigem avaliação clínica, acompanhamento especializado e reajustes frequentes ao longo do tempo, com custos, deslocações e períodos de adaptação prolongados. A diabetes e a doença vascular estão entre as principais causas de amputação, e o número de pessoas com perda de membro nos EUA deverá passar de 1,6 milhões em 2005 para 3,6 milhões em 2050 \cite{zieglergraham2008}. Ao mesmo tempo, apenas uma em cada dez pessoas que precisam de produtos de apoio tem acesso a eles \cite{who2017} (Figura~\ref{fig:contexto}).
+
+A visão do ADAPTIS é que, dentro de dez a quinze anos, uma pessoa com amputação possa receber uma prótese produzida em série, num de poucos tamanhos-base, que se ajusta a ela em minutos e continua a ajustar-se ao longo da vida: quando perde peso, envelhece ou muda de terreno. O técnico ortoprotésico continua no centro do processo, mas deixa de gastar tempo em correções repetitivas e passa a supervisionar ajustes propostos por um sistema que mede a marcha de forma objetiva.
+
+Esta visão assenta em três ideias. Primeiro, a \textbf{modularidade}: estruturas em tamanhos-base, combinadas com mecanismos de ajuste, poderão reduzir a necessidade de componentes totalmente personalizados e baixar o custo de produção e de manutenção. Segundo, o \textbf{ajuste orientado por dados}: sensores e algoritmos transformam o alinhamento, hoje dependente da observação do técnico, num processo mensurável e repetível. Terceiro, a \textbf{sustentabilidade}: materiais piezoelétricos sem chumbo recolhem parte da energia da passada, reduzem os carregamentos e alinham o dispositivo com a transição verde.
+
+O projeto ilustra também a evolução da engenharia mecânica, que deixa de projetar componentes isolados e passa a criar sistemas inteligentes, conectados e centrados nas pessoas, onde mecânica, materiais, eletrónica, dados e inteligência artificial trabalham em conjunto. A IA é usada como ferramenta de personalização que complementa o engenheiro e o técnico, e não como substituto.
+
+A longo prazo, depois deste projeto, a equipa pretende avançar para a certificação como dispositivo médico (marcação CE ao abrigo do MDR \cite{mdr2017}), alargar o conceito ao membro superior e criar uma empresa de base tecnológica para produzir e manter os módulos.
+\end{campotexto}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{fig_contexto.png}
+  \caption{Contexto social: aumento previsto do número de pessoas com perda de membro nos EUA \cite{zieglergraham2008} e acesso a produtos de apoio \cite{who2017}.}
+  \label{fig:contexto}
+\end{figure}
+
+\subsection{Avanços científicos e tecnológicos}
+\begin{campotexto}
+\textbf{Estado da arte.} As próteses de membro inferior evoluíram de sistemas passivos, alinhados manualmente pelo técnico, para sistemas que medem e atuam (Figura~\ref{fig:evolucao}). Os joelhos com microprocessador, como o C-Leg, ajustam o amortecimento em tempo real e apresentam benefícios em segurança e eficiência energética \cite{highsmith2010}. Os tornozelos motorizados dão impulso ativo na passada e aproximam a marcha do padrão fisiológico \cite{herr2012}.
+
+A personalização destes dispositivos continua, no entanto, a ser feita sobretudo à mão. A identificação manual de desalinhamentos é pouco fiável e a revisão sistemática de Khamis et al. aponta a necessidade de sistemas de alinhamento automático, com a aprendizagem automática como via em estudo \cite{khamis2024}. Wen et al. mostraram que um controlador de aprendizagem por reforço consegue ajustar online 12 parâmetros de impedância de um joelho robótico em cerca de 10 minutos, num ensaio com um participante com amputação \cite{wen2020}. Nas patentes, há tornozelos que medem a inclinação do terreno e ajustam o ângulo do pé \cite{patente_ossur2009} e sistemas de alinhamento dinâmico interativo em tempo real, baseados na análise de movimento \cite{patente_motek2013}.
+
+Na energia, os materiais piezoelétricos convertem a deformação da passada em eletricidade. Um calçado com elementos piezoelétricos produziu em média cerca de 8 mW \cite{shenck2001,riemer2011}, e estes sistemas ficam tipicamente abaixo dos 100 mW, enquanto geradores mecânicos no calcanhar ou no joelho chegam à ordem dos watts \cite{riemer2011} (Figura~\ref{fig:potencia}). A energia piezoelétrica serve, por isso, sensores e eletrónica de baixo consumo, mas não motores. O PZT, o piezoelétrico cerâmico mais usado, contém chumbo; o PVDF e os seus copolímeros são polímeros piezoelétricos flexíveis e sem chumbo \cite{martins2014}.
+
+\textbf{Lacuna.} Na literatura e nas patentes consultadas, a produção em tamanhos-base, o autoajuste contínuo do alinhamento e da rigidez e a recolha de energia na sola surgem em separado. Nenhuma solução os junta num único sistema modular.
+
+\textbf{Avanços propostos.} O ADAPTIS pretende avançar o estado da arte em quatro pontos (Figura~\ref{fig:arquitetura}):
+\begin{itemize}[leftmargin=1.4em, itemsep=2pt, topsep=4pt]
+  \item \textbf{Estrutura modular em tamanhos-base (S, M, L, XL)} com mecanismos que ajustam comprimento, alinhamento, rigidez e amortecimento do joelho e do tornozelo e o ângulo do pé, validada segundo a ISO 10328 \cite{iso10328}.
+  \item \textbf{Sensorização integrada da marcha} com unidades inerciais, sensores de pressão e de ângulo, que medem comprimento do passo, cadência, distribuição de carga e simetria com o membro saudável.
+  \item \textbf{Algoritmo de ajuste seguro}, que compara a marcha medida com uma marcha-alvo individualizada e propõe ajustes progressivos dentro de limites definidos pelo técnico, combinando otimização e aprendizagem por reforço \cite{wen2020} com regras de segurança explícitas.
+  \item \textbf{Sola piezoelétrica sem chumbo} (PVDF, ZnO ou materiais de base biológica) como fonte complementar da bateria, dimensionada para o consumo real da eletrónica.
+\end{itemize}
+
+\textbf{Metodologia.} O trabalho começa por definir requisitos com técnicos e utilizadores e por dimensionar os tamanhos-base a partir de dados antropométricos. Segue-se o projeto mecânico assistido por simulação (FEM), o desenvolvimento dos sensores e da sola, e o treino do algoritmo, primeiro em simulação e depois em laboratório de marcha com captura de movimento e plataformas de forças. A validação termina com um estudo-piloto supervisionado. O projeto parte de um conceito (TRL 2) e pretende chegar a TRL 5.
+
+\textbf{Hipótese central.} A prótese reduz o número de reajustes manuais e o tempo de adaptação, mantendo a segurança e o conforto. A eficácia do controlo, a robustez dos atuadores, o consumo energético e o custo total serão quantificados em ensaios antes de se afirmarem benefícios clínicos ou económicos.
+\end{campotexto}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\textwidth]{fig_evolucao.png}
+  \caption{Níveis de adaptação das próteses de membro inferior e posição do ADAPTIS \cite{highsmith2010,herr2012,wen2020,khamis2024}.}
+  \label{fig:evolucao}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\textwidth]{fig_arquitetura.png}
+  \caption{Arquitetura proposta: (1) sensores, (2) atuadores e estrutura, (3) sola piezoelétrica e (4) eletrónica e aplicação. Imagem conceptual da prótese retirada do \textit{website} do projeto.}
+  \label{fig:arquitetura}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\textwidth]{fig_potencia.png}
+  \caption{Potência recolhida durante a marcha: materiais piezoelétricos (mW) face a geradores mecânicos (W) \cite{shenck2001,riemer2011}.}
+  \label{fig:potencia}
+\end{figure}
+
+\subsection{Objetivos}
+\begin{campotexto}
+\begin{itemize}[leftmargin=1.4em, itemsep=2pt, topsep=2pt]
+  \item \textbf{O1 (mês 15):} projetar e validar por simulação uma estrutura em 4 tamanhos-base que cubra pelo menos 90\,\% dos adultos da população de referência.
+  \item \textbf{O2 (mês 24):} construir um protótipo integrado que cumpra os ensaios estruturais da ISO 10328 e ajuste comprimento, alinhamento e rigidez sem intervenção manual.
+  \item \textbf{O3 (mês 21):} desenvolver uma sola piezoelétrica sem chumbo que forneça pelo menos 1 mW médio em marcha normal e resista a 1 milhão de ciclos de carga.
+  \item \textbf{O4 (mês 30):} validar em laboratório de marcha um algoritmo que reduza a assimetria da marcha em pelo menos 20\,\% face à configuração inicial, em menos de 15 minutos.
+  \item \textbf{O5 (mês 36):} concluir um estudo-piloto com 10 utilizadores que mostre menos reajustes manuais do que o processo convencional, sem eventos adversos graves.
+\end{itemize}
+\end{campotexto}
+
+\subsection{Interdisciplinaridade}
+\begin{campotexto}
+O ADAPTIS junta engenharia mecânica (projeto estrutural, mecanismos, atuadores e ensaios), ciência dos materiais (polímeros e cerâmicos piezoelétricos sem chumbo, compósitos), engenharia eletrónica (sensores, eletrónica de baixo consumo, gestão de energia) e informática (aprendizagem automática, aplicação e gestão de dados). Fora da engenharia, envolve a biomecânica e a reabilitação (marcha-alvo, protocolos de ensaio), a ortoprotesia (prática clínica e segurança), o direito (MDR, regulamento da IA e RGPD) e o design centrado no utilizador (conforto, estética e aceitação). Estas áreas cruzam-se nas mesmas tarefas: a sola, por exemplo, é um problema de materiais, de mecânica de contacto e de eletrónica ao mesmo tempo. A parceria com a NeuroMech Systems e com um parceiro clínico traz a perspetiva da saúde desde o início.
+\end{campotexto}
